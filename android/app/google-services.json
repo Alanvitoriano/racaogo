@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "189655521919",
+    "project_id": "racaogo",
+    "storage_bucket": "racaogo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189655521919:android:18b5d263d08a2660837d4a",
+        "android_client_info": {
+          "package_name": "com.example.racaogo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "189655521919-rs47pnians92tn3rg3ba5flapfsbuu94.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.racaogo",
+            "certificate_hash": "167c277f587a9acb593a0e0970c2ab70c08c79b3"
+          }
+        },
+        {
+          "client_id": "189655521919-4l0nctb8g8hi7u0re9n01k845gej6rum.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABpW2KH9XSHEEpvLNnXqxysGMJHuIo7NA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "189655521919-4l0nctb8g8hi7u0re9n01k845gej6rum.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
